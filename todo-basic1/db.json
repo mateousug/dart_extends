@@ -1,0 +1,9 @@
+{
+  "todos": [
+    {
+      "id": "2",
+      "title": "Hacer ejercicio",
+      "completed": false
+    }
+  ]
+}
